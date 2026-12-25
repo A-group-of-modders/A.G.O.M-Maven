@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.mrmodder",
+    "module": "YetAnotherModLibrary",
+    "version": "0.5.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.8"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "YetAnotherModLibrary-0.5.0.jar",
+          "url": "YetAnotherModLibrary-0.5.0.jar",
+          "size": 119200,
+          "sha512": "132a38220a0f1c7ae53cffcfc052fb7d650087e0e5157ebd6c76d0d799cc2aa281c926f76bdd0f9ea8c9405473ec2088a0e346def723936a88e4f40c16e77907",
+          "sha256": "1a02cc44996ce0273ab52512acd25426abfab8711a0b7d49dd40845af933d534",
+          "sha1": "15f8c518fa5151fab8e0442e5a89adb71ef9be0b",
+          "md5": "b1ccf4aa43cedb4281ae98c49b20894f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "YetAnotherModLibrary-0.5.0.jar",
+          "url": "YetAnotherModLibrary-0.5.0.jar",
+          "size": 119200,
+          "sha512": "132a38220a0f1c7ae53cffcfc052fb7d650087e0e5157ebd6c76d0d799cc2aa281c926f76bdd0f9ea8c9405473ec2088a0e346def723936a88e4f40c16e77907",
+          "sha256": "1a02cc44996ce0273ab52512acd25426abfab8711a0b7d49dd40845af933d534",
+          "sha1": "15f8c518fa5151fab8e0442e5a89adb71ef9be0b",
+          "md5": "b1ccf4aa43cedb4281ae98c49b20894f"
+        }
+      ]
+    }
+  ]
+}
