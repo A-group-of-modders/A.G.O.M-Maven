@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="AirSandboxBuildReloadHold"><![CDATA[{}]]></component>
+  <component name="AirSandboxBuildReloadHold">{}</component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ed82422e-0fd3-4172-8038-8b6b0fed62e5" name="Changes" comment="YETAML Release 0.5.0" />
+    <list default="true" id="ed82422e-0fd3-4172-8038-8b6b0fed62e5" name="Changes" comment="YETAML Release 0.5.0&#10;Finished moving everything over from the mod into the library" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -86,6 +86,7 @@
     <MESSAGE value="Release 0.3.1" />
     <MESSAGE value="YETAML Release 0.4.2" />
     <MESSAGE value="YETAML Release 0.5.0" />
-    <option name="LAST_COMMIT_MESSAGE" value="YETAML Release 0.5.0" />
+    <MESSAGE value="YETAML Release 0.5.0&#10;Finished moving everything over from the mod into the library" />
+    <option name="LAST_COMMIT_MESSAGE" value="YETAML Release 0.5.0&#10;Finished moving everything over from the mod into the library" />
   </component>
 </project>
