@@ -27,11 +27,11 @@
         {
           "name": "YetAnotherModLibrary-0.5.0.jar",
           "url": "YetAnotherModLibrary-0.5.0.jar",
-          "size": 156342,
-          "sha512": "e800dc3257f6422b1522e5dd2832f081c63fbd720854faf80fd7c01029b8155a2e28fa67be6a82a6d5f0aba39cde52e18122ec0a71a35c07d2cae40afb7f83e3",
-          "sha256": "6d9de4ec926c2b0074e4dffc01516d10e8b4470468b1decefe3e4ee82bd4778f",
-          "sha1": "62780bacc0d5a13092d1f31a4d7598b84a7dedf4",
-          "md5": "72614ce996532ab92a098181fd05e80a"
+          "size": 164823,
+          "sha512": "8748716ff59a456c1d5428e9c1ac08aec3f6f89806304cb44b8026b47bea8e24cb2cceed7f99164e751271a15a45b8335f16cf12097984420516859f812f9394",
+          "sha256": "cc76a867c06d11f3a54cd7b9a9d324ef537ae8bd6eee742a45c7c8b8e3df7d64",
+          "sha1": "be943efaf0cd3c0a11a01249364326f4bf823822",
+          "md5": "484096770367d838758cc1f54ceab920"
         }
       ]
     },
@@ -48,11 +48,11 @@
         {
           "name": "YetAnotherModLibrary-0.5.0.jar",
           "url": "YetAnotherModLibrary-0.5.0.jar",
-          "size": 156342,
-          "sha512": "e800dc3257f6422b1522e5dd2832f081c63fbd720854faf80fd7c01029b8155a2e28fa67be6a82a6d5f0aba39cde52e18122ec0a71a35c07d2cae40afb7f83e3",
-          "sha256": "6d9de4ec926c2b0074e4dffc01516d10e8b4470468b1decefe3e4ee82bd4778f",
-          "sha1": "62780bacc0d5a13092d1f31a4d7598b84a7dedf4",
-          "md5": "72614ce996532ab92a098181fd05e80a"
+          "size": 164823,
+          "sha512": "8748716ff59a456c1d5428e9c1ac08aec3f6f89806304cb44b8026b47bea8e24cb2cceed7f99164e751271a15a45b8335f16cf12097984420516859f812f9394",
+          "sha256": "cc76a867c06d11f3a54cd7b9a9d324ef537ae8bd6eee742a45c7c8b8e3df7d64",
+          "sha1": "be943efaf0cd3c0a11a01249364326f4bf823822",
+          "md5": "484096770367d838758cc1f54ceab920"
         }
       ]
     }

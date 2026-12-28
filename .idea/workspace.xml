@@ -5,8 +5,23 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ed82422e-0fd3-4172-8038-8b6b0fed62e5" name="Changes" comment="YETAML Release 0.5.0&#10;Added an easy way to get rotation and position of a held item">
+    <list default="true" id="ed82422e-0fd3-4172-8038-8b6b0fed62e5" name="Changes" comment="YETAML Release 0.5.0&#10;Flashlight stuff + messing around with shadowmaps">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.jar.md5" beforeDir="false" afterPath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.jar.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.jar.sha1" beforeDir="false" afterPath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.jar.sha1" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.jar.sha256" beforeDir="false" afterPath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.jar.sha256" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.jar.sha512" beforeDir="false" afterPath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.jar.sha512" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.module" beforeDir="false" afterPath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.module" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.module.md5" beforeDir="false" afterPath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.module.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.module.sha1" beforeDir="false" afterPath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.module.sha1" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.module.sha256" beforeDir="false" afterPath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.module.sha256" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.module.sha512" beforeDir="false" afterPath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/0.5.0/YetAnotherModLibrary-0.5.0.module.sha512" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/maven-metadata.xml" beforeDir="false" afterPath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/maven-metadata.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/maven-metadata.xml.md5" beforeDir="false" afterPath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/maven-metadata.xml.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/maven-metadata.xml.sha1" beforeDir="false" afterPath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/maven-metadata.xml.sha1" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/maven-metadata.xml.sha256" beforeDir="false" afterPath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/maven-metadata.xml.sha256" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/maven-metadata.xml.sha512" beforeDir="false" afterPath="$PROJECT_DIR$/com/mrmodder/YetAnotherModLibrary/maven-metadata.xml.sha512" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -94,6 +109,7 @@
     <MESSAGE value="YETAML Release 0.5.0" />
     <MESSAGE value="YETAML Release 0.5.0&#10;Finished moving everything over from the mod into the library" />
     <MESSAGE value="YETAML Release 0.5.0&#10;Added an easy way to get rotation and position of a held item" />
-    <option name="LAST_COMMIT_MESSAGE" value="YETAML Release 0.5.0&#10;Added an easy way to get rotation and position of a held item" />
+    <MESSAGE value="YETAML Release 0.5.0&#10;Flashlight stuff + messing around with shadowmaps" />
+    <option name="LAST_COMMIT_MESSAGE" value="YETAML Release 0.5.0&#10;Flashlight stuff + messing around with shadowmaps" />
   </component>
 </project>
